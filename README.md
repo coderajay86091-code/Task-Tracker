@@ -1,36 +1,122 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📋 Task Tracker
 
-## Getting Started
+A simple and responsive Task Tracker application built with **Next.js**. It helps users manage daily tasks by adding, deleting, updating, and filtering tasks. All tasks are stored in the browser using Local Storage.
 
-First, run the development server:
+---
+
+## 🚀 Features
+
+- ➕ Add New Task
+- 🗑 Delete Task
+- ✅ Mark Task as Completed / Pending
+- 📊 Task Statistics
+- 🔍 Filter Tasks
+  - All
+  - Pending
+  - Completed
+- 💾 Local Storage Support
+- 📱 Responsive Design
+
+---
+
+## 🛠 Tech Stack
+
+- Next.js 16
+- React
+- JavaScript
+- CSS
+
+---
+
+## 📂 Folder Structure
+
+```
+task-tracker/
+│
+├── app/
+│   ├── globals.css
+│   ├── layout.js
+│   └── page.js
+│
+├── components/
+│   ├── Header.jsx
+│   ├── TaskStats.jsx
+│   ├── FilterButtons.jsx
+│   ├── TaskForm.jsx
+│   ├── TaskList.jsx
+│   ├── TaskCard.jsx
+│   └── Footer.jsx
+│
+└── README.md
+```
+
+---
+
+## ▶️ Installation
+
+Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+Go to project
+
+```bash
+cd task-tracker
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run project
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📚 Concepts Practised
 
-To learn more about Next.js, take a look at the following resources:
+- React Components
+- Props
+- useState
+- useEffect
+- Conditional Rendering
+- Event Handling
+- Arrays & Objects
+- map()
+- filter()
+- Spread Operator
+- Local Storage
+- Responsive Design
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🔮 Future Improvements
 
-## Deploy on Vercel
+- Edit Task
+- Search Task
+- Sort by Priority
+- Due Date
+- Categories
+- Dark Mode
+- Progress Bar
+- Drag and Drop
+- Toast Notifications
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 👨‍💻 Author
+
+Mayank Sahu
