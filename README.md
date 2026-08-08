@@ -30,7 +30,7 @@ A simple and responsive Task Tracker application built with **Next.js**. It help
 
 ## 📂 Folder Structure
 
-```
+```text
 task-tracker/
 │
 ├── app/
@@ -60,7 +60,7 @@ Clone the repository
 git clone <repository-url>
 ```
 
-Go to project
+Go to the project directory
 
 ```bash
 cd task-tracker
@@ -72,15 +72,15 @@ Install dependencies
 npm install
 ```
 
-Run project
+Run the development server
 
 ```bash
 npm run dev
 ```
 
-Open
+Open your browser and visit
 
-```
+```text
 http://localhost:3000
 ```
 
@@ -119,4 +119,4 @@ http://localhost:3000
 
 ## 👨‍💻 Author
 
-Mayank Sahu
+**Ajay Rawat**
